@@ -439,6 +439,6 @@ The repository includes a proprietary `LICENSE` governing material I own; it is 
    
 ***Made with ❤️ and a bit of 🪄.***
 <br>
-**©️ 2026 Alysha Pursley. All Rights Reserved.**
+**©️ 2026 Alysha Pursley (The Web Witch). All Rights Reserved.**
 
 </div>
